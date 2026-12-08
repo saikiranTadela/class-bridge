@@ -1,0 +1,9 @@
+Your Spring Boot services will use these values when running from IntelliJ:
+
+Service	Setting
+user-service DB	jdbc:postgresql://localhost:5432/user_db
+scheduling-service DB	jdbc:postgresql://localhost:5432/scheduling_db
+notification-service DB	jdbc:postgresql://localhost:5432/notification_db
+DB username / password	classbridge / classbridge_dev_pw
+RabbitMQ	host localhost, port 5672, same username and password
+SMTP (Mailpit)	host localhost, port 1025, no authentication
