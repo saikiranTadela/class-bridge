@@ -20,7 +20,7 @@ public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    @Setter(AccessLevel.NONE) // Prevents generating setId()
+    @Setter(AccessLevel.NONE)
     @Column(name = "id", updatable = false, nullable = false)
     private UUID id;
 
