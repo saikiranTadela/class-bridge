@@ -1,0 +1,10 @@
+### Register a new tutor
+POST http://localhost:8081/auth/register
+Content-Type: application/json
+
+{
+  "email": "asha@example.com",
+  "password": "Password123!",
+  "fullName": "Asha Sharma",
+  "role": "TUTOR"
+}
