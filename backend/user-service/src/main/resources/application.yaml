@@ -16,5 +16,11 @@ spring:
       ddl-auto: validate
 
   flyway:
-      enabled: true
-      locations: classpath:db/migration
+    enabled: true
+    locations: classpath:db/migration
+
+jwt:
+  issuer: classbridge-user-service
+  expiry-minutes: 60
+  private-key-path: ${JWT_PRIVATE_KEY_PATH:file:C:/Users/SAIKIRAN-PRONIX/Desktop/inteliiJ/projects/keys-classbridge/private.pem}
+  public-key-path: ${JWT_PUBLIC_KEY_PATH:file:C:/Users/SAIKIRAN-PRONIX/Desktop/inteliiJ/projects/keys-classbridge/public.pem}
